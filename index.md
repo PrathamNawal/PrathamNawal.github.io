@@ -28,7 +28,7 @@ Each one states a recorded result and a gap.
 
 - [Review Trust Agent: AI that helps an analyst judge reviews](./work/review-trust-agent/): A new trained model ranks filtered reviews better than the old one, but finds only 8.4% of them. It missed its target.
 
-- [Harness² Lab: a support agent that tries to improve itself](./work/harness-lab/): One round of self-improvement raised practice cases passed from 64% to 77%. Unseen cases are not yet scored.
+- [Harness² Lab: a support agent that tries to improve itself](./work/harness-lab/): A self-improvement run raised practice cases passed from 64% to 77%, then fell from 75% to 64% on unseen ones.
 
 - [Dispute Resolver: four agents settling AI shopping disputes](./work/dispute-resolver/): 6 of 10 test cases right, against a target of 8. Its escalation rule is only an instruction to the model.
 
