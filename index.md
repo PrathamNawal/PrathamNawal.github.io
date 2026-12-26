@@ -1,0 +1,49 @@
+# Pratham Nawal
+
+Senior product manager for AI and ML platforms, who builds working AI prototypes and measures them honestly.
+
+I am a Senior Product Manager for AI and ML platforms at PayPal. I started as a data scientist. On the side I build AI agents and ML systems, test them, and write down where they fail.
+
+## The path so far
+
+| When | Role | What it gave me |
+|---|---|---|
+| First | Data scientist and ML engineer | Vision, text, tabular and recommender models. A paper at ACM Multimedia. |
+| Then | Product manager, GoKwik | A risk product and checkout workflows that grew from 70 to 2,500+ merchants, with 80% retention in month three. |
+| Now | Senior PM, AI/ML Platform, PayPal | Simulation and experimentation platforms. Experiment speed went up 5x. |
+
+## Current work
+
+At PayPal I work on the platforms that teams use to test risk models and rules before they go live. In my side projects I ask the same question of AI agents: **what would prove this is safe to ship?**
+
+## Flagship projects
+
+Each one states a recorded result and a gap.
+
+- [Creator Momentum: a model that beats the simple answer](./work/creator-momentum/): My launch model was 5% worse than a lookup table. Its replacement was 14.5% better on 6 December. The release gate does not check breakout calls.
+
+- [Review Trust Agent: AI that helps an analyst judge reviews](./work/review-trust-agent/): On 3,000 held-out reviews a tuned rule found 7.8% of filtered ones, up from 4.8%, and lost a little accuracy. It missed its target.
+
+- [Harness² Lab: a support agent that tries to improve itself](./work/harness-lab/): The agent passed 4 of 5 key tests in two clean runs. The self-improvement loop has not yet finished a run.
+
+- [Dispute Resolver: four agents settling AI shopping disputes](./work/dispute-resolver/): 6 of 10 test cases right, against a target of 8. Its escalation rule is only an instruction to the model.
+
+- [PortfolioX: turning design work into case studies](./work/portfoliox/): A portfolio builder for designers. In an offline run, its AI writing button returned broken text.
+
+## Depth: how I design agents
+
+- [Harness design](./work/harness-lab-design/): instructions, tools, memory, settings and how a change earns its place.
+- [Evidence before verdict](./work/review-trust-agent-design/): an agent that gathers facts and leaves the decision to a person.
+- [A chain of agents](./work/dispute-resolver-design/): where code should check what a model decides.
+
+## Range
+
+- [Agent experiments](./projects/agent-experiments/): a negotiation coach, design patterns and a LangGraph course.
+- [Games, apps and media](./projects/other-builds/): browser games, a film drawn by code and an on-phone notes app.
+- [Data science roots](./projects/data-science-roots/): the machine learning work I began with.
+
+## How to read this site
+
+Each story starts with the answer. Numbers come from saved results, code or my profile. Ideas I have not tested are marked as not run. Much of the recent code was written with AI coding tools, and the pages say so where the record shows it.
+
+[LinkedIn](https://www.linkedin.com/in/prathamnawal/) · [Medium](https://medium.com/@prathamnawal) · [GitHub](https://github.com/PrathamNawal)

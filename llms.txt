@@ -1,0 +1,13 @@
+# Pratham Nawal
+
+> A product manager for ML and risk platforms who builds working AI prototypes and measures them honestly.
+
+## Documentation Sets
+
+- [Abridged documentation](https://prathamnawal.github.io/llms-small.txt): a compact version of the documentation for Pratham Nawal, with non-essential content removed
+- [Complete documentation](https://prathamnawal.github.io/llms-full.txt): the full documentation for Pratham Nawal
+
+## Notes
+
+- The complete documentation includes all content from the official documentation
+- The content is automatically generated from the same source as the official documentation
