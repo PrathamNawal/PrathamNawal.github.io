@@ -26,9 +26,9 @@ Each one states a recorded result and a gap.
 
 - [Creator Momentum: a model that beats the simple answer](./work/creator-momentum/): My launch model was 5% worse than a lookup table. Its replacement was 14.5% better on 6 December. The release gate does not check breakout calls.
 
-- [Review Trust Agent: AI that helps an analyst judge reviews](./work/review-trust-agent/): On 3,000 held-out reviews a tuned rule found 7.8% of filtered ones, up from 4.8%, and lost a little accuracy. It missed its target.
+- [Review Trust Agent: AI that helps an analyst judge reviews](./work/review-trust-agent/): A new trained model ranks filtered reviews better than the old one, but finds only 8.4% of them. It missed its target.
 
-- [Harness² Lab: a support agent that tries to improve itself](./work/harness-lab/): The agent passed 4 of 5 key tests in two clean runs. The self-improvement loop has not yet finished a run.
+- [Harness² Lab: a support agent that tries to improve itself](./work/harness-lab/): A self-improvement run raised practice cases passed from 64% to 77%, then fell from 75% to 64% on unseen ones.
 
 - [Dispute Resolver: four agents settling AI shopping disputes](./work/dispute-resolver/): 6 of 10 test cases right, against a target of 8. Its escalation rule is only an instruction to the model.
 
